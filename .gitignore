@@ -1,0 +1,23 @@
+# Jupyter Notebook cache
+.ipynb_checkpoints/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+*.egg-info/
+
+# Jupyter Notebook temp files
+*.ipynb_temp
+
+# Virtual environments
+.venv/
+
+# Too large to push
+saves/
+
+# Temp files
+temp*
+.nfs*
